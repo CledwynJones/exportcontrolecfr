@@ -1,21 +1,125 @@
-diff --git a/ecfr_data/title-22_part-121.xml b/ecfr_data/title-22_part-121.xml
-index 0d07320..7ddeb00 100644
---- a/ecfr_data/title-22_part-121.xml
-+++ b/ecfr_data/title-22_part-121.xml
-@@ -52,7 +52,6 @@
- 
- <DIV8 N="121.1" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-22/section-121.1&quot;,&quot;citation&quot;:&quot;22 CFR 121.1&quot;}">
- <HEAD>&#xA7; 121.1 The United States Munitions List.</HEAD>
--<XREF ID="20260723" REFID="25" AMDINSN="2">Link to an amendment published at 91 FR 46281, July 23, 2026.</XREF>
- <XREF ID="20260828" REFID="12" AMDINSN="3">Link to an amendment published at 91 FR 55462, Aug. 28, 2026.</XREF>
- <P>(a)-(b) [Reserved]</P>
- <EXTRACT>
-@@ -65,7 +64,7 @@
- <HED>Note 1 to paragraph (<E T="01">c</E>):</HED>
- <P>Integration does not include only attaching to the firearm or rail.</P></NOTE>
- <P>* (d) Fully automatic shotguns regardless of gauge.</P>
--<P>* (e) Silencers, mufflers, and sound suppressors.</P>
-+<P>* (e) Silencers, mufflers, and sound suppressors, specially designed for defense articles described in paragraph (b) or (d) of this category.</P>
- <P>(f) [Reserved]</P>
- <P>(g) Barrels, receivers (frames), bolts, bolt carriers, slides, or sears specially designed for the articles in paragraphs (a), (b), and (d) of this category.</P>
- <P>(h) Parts, components, accessories, and attachments, as follows:</P>
+diff --git a/ecfr_data/title-15_part-744.xml b/ecfr_data/title-15_part-744.xml
+index ffb122e..3a127f9 100644
+--- a/ecfr_data/title-15_part-744.xml
++++ b/ecfr_data/title-15_part-744.xml
+@@ -16535,6 +16535,14 @@ No. 2 Flat Loselianis Ave. Tbilisi, Georgia.</TD>
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">MSFusion Sdn. Bhd. No. 10-01, Jalan Mutiara Emas 2/5, Taman Mount Austin, 81100, Johor Bahru, Malaysia; <E T="03">and</E> Suite 61.02, Level 61 Menara Exchange 106, Lingkaran TRX, Tun Razak Exchange, 5188, Kuala Lumpur, Malaysia; <E T="03">and</E> Unit No. B0341Block B Eko Galleria Jalan Eko Botani 3 Taman Eko Botani, Iskandar Puteri, Johor, 79100, Malaysia; <E T="03">and</E> Bandar Cemerlang Industrial Park, 81800, Kota Tinggi, Johor, Malaysia.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">Muhamad Fazil bin Khalid, 33-88 Menara Keck Seng, 203 Jalan Bukit Bintang, Kuala Lumpur, Malaysia; <E T="03">and</E> A-17-8 Tower A, Menara Atlas, Plaza Pantai 5, Jalan 4/83A, off Jalan Pantai Baru, Kuala Lumpur, Malaysia; <E T="03">and</E> No. 2 Jalan 29C, Selayang Baru, Batu Caves, Selangor, Malaysia.</TD>
+ <TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
+ <TD class="left border-right-single">Presumption of denial</TD>
+@@ -16575,6 +16583,14 @@ No. 2 Flat Loselianis Ave. Tbilisi, Georgia.</TD>
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">Pt Megaspeed International B0342, Blok B Eko Galleria, Jalan Eko Botani 3, Taman Eko Botani, Johor, 79100, Malaysia; <E T="03">and</E> 19B, Jalan Tapah, Off Jalan Goh Hock Huat, 41400 Klang Selangor, 41400, Malaysia; <E T="03">and</E> Suite 25, 03a, Level 25 Square Office Tower 106-108, Jalan Wong Ah Foo K, 80000, Johor Bahru, Johor, Malaysia.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">Quantum Aviation and Supply SDN BHD, No. 12-20, Level 12, Duple Office, Plaza Azalea, Persiaran Bandaraya, Seksyen 14, 40000 Shah Alam, Selangor, Malaysia; <E T="03">and</E> Lot 204 CSC building, KLAS Cargo complex, KLIA 64000 Sepang, Selangor Darul Ehsan, Malaysia.</TD>
+ <TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
+ <TD class="left border-right-single">Presumption of denial</TD>
+@@ -16611,6 +16627,17 @@ No. 2 Flat Loselianis Ave. Tbilisi, Georgia.</TD>
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">Speedmatrix Sdn Bhd., a.k.a., the following one alias:
++<br/>&#x2014;Speedmatrix.
++<br/>
++<br/> B0342, Blok B Eko Galleria, Jalan Eko Botani 3, Taman Eko Botani, Johor, 79100, Malaysia; <E T="03">and</E> 19B, Jalan Tapah, Off Jalan Goh Hock Huat, Klang Selangor, 41400, Malaysia; <E T="03">and</E> Suite 25, 03a, Level 25 Square Office Tower 106-108, Jalan Wong Ah Foo K, 80000, Johor Bahru, Johor, Malaysia.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">Supra Tech Sdn Bhd, 33-3, IB Tower, Persiaran KLCC, Kuala Lumpur, 50450, Malaysia.</TD>
+ <TD class="left border-right-single">For all items subject to the EAR. (See &#xA7;&#xA7; 734.9(g),<sup>3</sup> 746.8(a)(3), and 744.11 of the EAR)</TD>
+ <TD class="left border-right-single">Policy of denial for all items subject to the EAR. See &#xA7; 746.8(b)</TD>
+@@ -29890,6 +29917,17 @@ Suite Number 406, 4th Floor, Ibrahim Trade Tower, Plot Number 1, Block Number 6,
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">Apex Enterprise Solutions (Singapore) Private Limited, a.k.a., the following one alias:
++<br/>&#x2014;Apex.
++<br/>
++<br/> 51 Bras Basah Road, #03-06, Lazada One, Singapore; <E T="03">and</E> 51 Lazada One, 06, Bras Basah Road, Singapore.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">Beijing Highlander Digital Technology Co., Ltd., 1 Sunview Rd., #08-43, Singapore 627615. (See alternate address under China).</TD>
+ <TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
+ <TD class="left border-right-single">Presumption of denial</TD>
+@@ -30043,6 +30081,20 @@ Suite Number 406, 4th Floor, Ibrahim Trade Tower, Plot Number 1, Block Number 6,
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">Megaspeed International Pte. Ltd., a.k.a., the following four aliases:
++<br/>&#x2014;Megaspeed;
++<br/>&#x2014;Megaspeed International;
++<br/>&#x2014;7Road International; <E T="03">and</E>
++<br/>&#x2014;7Road International Pte. Ltd.
++<br/>
++<br/> 152 Beach Road, 189721, Singapore; <E T="03">and</E> 152, Gateway East, 02, Beach Road, Singapore; <E T="03">and</E> 10 Collyer Quay #07-02 Ocean Financial Centre, 049315, Singapore.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">Merlin Trading Company, a.k.a, the following one alias:
+ <br/>&#x2014;Merlin International Company.
+ <br/>
+@@ -30160,6 +30212,14 @@ Suite Number 406, 4th Floor, Ibrahim Trade Tower, Plot Number 1, Block Number 6,
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">Swiftdata Pte. Ltd. 26 Sin Ming Lane #04-121 Midview City, Singapore; <E T="03">and</E> 2 Venture Drive, #11-05 Vision Exchange, 608526, Singapore; <E T="03">and</E> 2 Vision Exchange, 05, Venture Drive, Singapore.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">TechCamel Pte. Ltd., a.k.a., the following two aliases:
+ <br/>&#x2014;TechCamel; <E T="03">and</E>
+ <br/>&#x2014;TECHCAMELTECHCAMEL PTE.LTD.
+@@ -30982,6 +31042,18 @@ Suite Number 406, 4th Floor, Ibrahim Trade Tower, Plot Number 1, Block Number 6,
+ </TR>
+ <TR>
+ <TD class="left border-right-single"> </TD>
++<TD class="left border-right-single">Megaspeed (Thailand) Co., Ltd., a.k.a., the following two aliases:
++<br/>&#x2014;7Road International; <E T="03">and</E>
++<br/>&#x2014;7Road International Pte. Ltd.
++<br/>
++<br/> 989 Siam Piwat Tower, Unit 1247, B1-B2, 12th Floor, Rama 1 Road, Pathumwan Subdistrict, Pathumwan District, Bangkok, 10330, Thailand.</TD>
++<TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
++<TD class="left border-right-single">Presumption of denial</TD>
++<TD class="left">91 FR 76149, 11/25/26.
++</TD>
++</TR>
++<TR>
++<TD class="left border-right-single"> </TD>
+ <TD class="left border-right-single">Mohamad Rifan, 987 Silom Road, Bang Rak, Bangkok, Thailand, 10500.</TD>
+ <TD class="left border-right-single">For all items subject to the EAR. (See &#xA7; 744.11 of the EAR)</TD>
+ <TD class="left border-right-single">Presumption of denial</TD>
